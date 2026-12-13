@@ -9,6 +9,8 @@
 **Current deployment (verified/unknown):**  
 **Investment instrument and counsel:**  
 **Warm intro or official application:**  
+**Pitch instructions URL, date checked and required format:**<br>
+**Sample access or file check (pass / hold), issue and next action:**<br>
 **Outreach status / next action:**  
 **Private data room permission:**  
 **US and Kenyan tax/legal questions:**

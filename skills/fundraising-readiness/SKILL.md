@@ -17,7 +17,7 @@ Founder stage, target users, actual product, jurisdiction, authorized data, curr
 2. Choose round instrument and dilution scenarios with qualified counsel.
 3. Segment investors by current fund mandate, stage, sector, ticket and Kenya eligibility.
 4. Research actual portfolio investments and conflicts from primary announcements.
-5. Write a tailored, concise outreach with traction and specific ask.
+5. Write a tailored, concise message with traction and a specific ask. [Check the submission route](../../growth/fundraising-readiness.md#check-the-submission-route) with a non-sensitive sample. Hold delivery until the founder approves the recipient and material.
 6. Track response, diligence, partner meetings, terms and follow-up without fabricating commitments.
 
 ## Completion

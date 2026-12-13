@@ -12,7 +12,7 @@ Use these guides to move from positioning to launch, channel learning, retention
 - [Paid ads, attribution and conversion quality](paid-acquisition.md) · [Skill](../skills/paid-acquisition/SKILL.md)
 - [Retention, virality and network effects](retention-virality-network-effects.md) · [Skill](../skills/retention-virality-network-effects/SKILL.md)
 - [Startup School and founder learning curriculum](startup-learning.md) · [Skill](../skills/startup-learning/SKILL.md)
-- [Fundraising readiness and investor outreach](fundraising-readiness.md) · [Skill](../skills/fundraising-readiness/SKILL.md)
+- [Fundraising readiness and investor outreach](fundraising-readiness.md) · [Deck delivery check](fundraising-readiness.md#check-the-submission-route) · [Skill](../skills/fundraising-readiness/SKILL.md)
 - [US-incorporated company fundraising and operating in Kenya](us-kenya-crossborder.md) · [Skill](../skills/us-kenya-crossborder/SKILL.md)
 - [Kenyan company incorporation, ongoing filings and taxes](kenya-incorporation-tax.md) · [Skill](../skills/kenya-incorporation-tax/SKILL.md)
 - [Investor qualification and Kenya deal evidence](investor-qualification.md) · [Skill](../skills/investor-qualification/SKILL.md)
